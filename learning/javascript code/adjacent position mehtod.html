@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            ADJACENT POSITION METHOD
+        </title>
+        <body>
+    <div id="myid">
+            <h1 id="myh1">HEADING</h1>
+             <h2 id="myh2">HEADING 2</h2>
+              <h3 id="myh3">HEADING3</h3>
+               <h4 id="myh4">HEADING4</h4>
+       </div>
+       <script>
+        var parentnode=document.getElementById("myid");
+        var h2=document.getElementById("myh2");
+        var span=document.createElement("span");
+        span.textContent="this is a span"
+        h2.insertAdjacentElement("beforebegin", span);
+         h2.insertAdjacentElement("afterend", span);
+          h2.insertAdjacentElement("afterbegin", span);
+           h2.insertAdjacentElement("beforeend", span);
+        console.log(parentnode);
+       </script>
+
+    
+     </body>
+
+    </head>
+</html>

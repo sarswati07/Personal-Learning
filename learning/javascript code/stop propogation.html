@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>stop propogation </title>
+    <style>
+        #one{
+            background-color: orange;
+            width:300px;
+            height:300px;
+        }
+        #two{
+            background-color: rgb(55, 160, 177);
+            height:200px;
+            width:200px;
+        }
+        #three{
+background-color: rgb(234, 163, 106);
+            height:100px;
+            width:100px;
+        }
+
+
+    </style>
+    <body>
+        <div id="one">1
+             <div id="two">2
+                 <div id="three">3
+
+        </div>
+        </div>
+        </div>
+        <script>
+            function div1(e){
+                this.style.backgroundColor="red";
+
+            }
+
+            function div2(e){
+this.style.backgroundColor="blue";
+   //   e.stopPropagation();     
+   e.stopImmediatePropagation(); }
+
+            function div2_2(e){
+this.style.width="250px";
+            }
+
+            function div3(e){
+this.style.backgroundColor="green";
+            }
+
+            var divone=document.getElementById("one");
+             var divtwo=document.getElementById("two");
+            var divthree=document.getElementById("three");
+
+            divone.addEventListener("click",div1,false);
+             divtwo.addEventListener("click",div2,false);
+              divtwo.addEventListener("click",div2_2,false);
+               divthree.addEventListener("click",div3,false);
+           
+        </script>
+    </body>
+
+
+</head>
+</html>

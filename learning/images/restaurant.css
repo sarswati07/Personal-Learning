@@ -1,0 +1,139 @@
+*{
+    margin:0px;
+    padding:0px;
+}
+body{
+    background-image:  url("fruits.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+}
+.logo {
+    
+    margin:-1px;
+  color: whitesmoke;
+  font-size: 30px;
+  font-family: coursive;
+  width: 100%;
+  height: 70px;
+  background-color: black;
+}
+.main{ 
+
+    height: 96px;
+  width: 162px;
+  margin-top: -46px;
+}
+
+
+.navbar{
+    margin:1px auto;
+    width: 100%;
+  height: 71px;
+
+
+}
+ul{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+ul li{
+   list-style-type:none;
+    display: flex;
+  float: left;
+  height: 20px;
+  width: 15px;
+  margin-left: 90px;
+  margin-top: -10px;
+  
+}
+ul li a{
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    font-family: coursive;
+    margin-right: 8px;
+    margin-left: 417px;
+  margin-top: -1px;
+  background-color: black;
+}
+
+
+ul li a:hover{
+    background-color: orange;
+    color:white;
+    width:100px;
+   
+}
+
+ button{
+ 
+  float: right;
+  margin: 3px;
+    margin-top: 3px;
+  margin-top: 0px;
+  padding: 16px;
+  font-size: 24px;
+  background-color:orange;
+  color: white;
+  margin-top: -25px;
+}
+
+button:hover{
+    background-color: red;
+    color:white;
+
+}
+
+.content{
+    position:absolute;
+    top:40%;
+    left:30%;
+    color:white;
+    font-family: coursive;
+    
+}
+.content h3{
+    font: 15px;
+    color: white;
+    font-family: coursive;
+    margin-left: 160px;
+}
+.content h1{
+    font-size: 47px;
+    margin-left: -42px;
+}
+.content p{
+     
+    font-size: 23px;
+  margin-left: 20px;
+  width: 546px;
+}
+.search{
+
+    margin-left: 177px;
+  margin-top: 30px;
+}
+.submit{margin-left: 205px;
+    margin-top: 27px;
+  }
+    
+   
+.submit a{
+    
+
+    color: white;
+  font-size: 20px;
+  text-decoration: none;
+  background-color: orange;
+  padding: 8px;
+  border-radius: 8px;
+}
+.submit a:hover{
+    background-color: red;
+    color:white;
+    
+}
+
+

@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html>
+    <head>
+<title>HTML TABLE PROPERTIES IN JAVASCRipt</title>
+
+
+        <body>
+            <table border="1px" id="mytab">
+                <caption>HTML TABLE IN JAVASCRIPT</caption>
+                <thead>
+                    <tr>
+                        <th>NAME</th>
+                          <th>class</th>
+                            <th>ROLLNO</th>
+                    </tr>
+                </thead>
+                <tbody id="mybody">
+                    <tr>
+                        <td>SARA</td>
+                         <td>BTECH</td>
+                          <td>40</td>
+
+                          </tr>
+<tr>
+                          <td>RITU</td>
+                         <td>MECHANICAL</td>
+                          <td>70</td>
+</tr>
+<tr>
+                           <td>MOULI</td>
+                         <td>CS</td>
+                          <td>20</td>
+                     </tr>
+                     
+                     <tr>
+                           <td>SHILAJA</td>
+                         <td>BTECH</td>
+                          <td>24</td>
+                          </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td>FATIMA</td>
+                         <td>dell</td>
+                          <td>intel</td>
+                    </tr>
+                </tfoot> 
+             
+            </table>
+            <script>
+               var table=document.getElementById("mytab");
+
+                //to access the caption
+
+               // var caption=table.caption;
+                //caption.innerHTML="new table";
+                //console.log(caption);
+              //  document.write(caption.innerHTML+"<br>");
+
+
+//to access the head
+
+           //   var thead=table.tHead;
+           //   document.write(thead.innerHTML)
+             // console.log(thead);
+
+
+//var thead=table.tHead;
+  //           thead.innerHTML="<tr> <th>id</th>  <th>koras</th>  <th>university</th>    </tr> "
+    //         console.log(thead);
+
+
+    //to access the footer
+
+
+   // var tfoot=table.tFoot;
+  //  document.write(tfoot.innerHTML);
+  //tfoot.innerHTML="<tfoot><tr><td>RIDHIMAA</td><td>BCA</td><td>45</td>  </tr> </tfoot>"
+  //console.log(tfoot);
+
+  //to access the body
+
+ // var body=table.tBodies;
+ //console.log(body);
+ //document.write(body);
+
+ //to create the caption
+  
+ //var cap=table.createCaption();
+ //cap.innerHTML="new caption"
+ //console.log(cap.innerHTML);
+ //document.write(cap);
+
+ //to delete the caption
+
+ //table.deleteCaption();
+
+ //create head table
+//var head=table.createTHead();
+//console.log(head);         
+//document.write(head);  
+
+//delete thead
+//var head=table.deleteTHead();
+//document.write(head);
+
+
+//var tfoot=table.createTFoot();
+//tfoot.innerHTML="<tfoot><tr><td>shiv</td> <td>yash </td> <td>raju</td></tr> </tfoot>
+//var tfoot=table.deleteTFoot();
+//console.log(tfoot);
+
+
+//insert row and cell
+//var row=table.insertRow(-1);
+//row.insertCell(0).textContent="newdata"
+//console.log(row);
+
+
+// to delete the row 
+//var del=table.deleteRow(0);
+//console.log(del);
+           
+
+var body=document.getElementById("mybody");
+
+// insert rows in body
+//var rows=body.rows;
+//rows[0].innerHTML="<td>sanyam</td><td>sanyam</td><td>sanyam</td>"
+//console.log(rows[0].innerHTML);
+
+
+
+
+
+//insert cell in body
+var rows=body.insertRow(-1);
+rows.insertCell().textContent="heloo";
+console.log(rows);
+           </script>
+            
+        </body>
+    </head>
+</html>

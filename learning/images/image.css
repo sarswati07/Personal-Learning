@@ -1,0 +1,11 @@
+body{
+    background-image:url("panda.jpg") ,url("cat.jpg"), url("agriculture.jpg");
+
+    background-size: 500px, 600px, 700px;
+    background-repeat: no-repeat , no-repeat, no-repeat;
+    background-position: 0px 0px, 460px 0px, 920px 0px;
+}
+h1{
+    background-color: black;
+    color:aliceblue;
+}

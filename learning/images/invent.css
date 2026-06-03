@@ -1,0 +1,53 @@
+
+   
+
+body{
+    background-image: url("invent.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.navbar{
+    width: 101%;
+  float: left;
+  background-color: rgba(30, 27, 27, 0.5);
+  height:45px;
+  margin: 0px;
+  padding: 0px;
+  color: white;
+  text-align: center;
+
+}
+ul{
+    list-style-type: none;
+    
+    overflow: hidden;
+    float: left;
+}
+li {
+    float: left;
+    margin-left:10px;
+    
+}
+li a{
+    float:left;
+   display: block;
+    font-size: 20px;
+    text-decoration: none;
+    text-align: center;
+    color: white;
+
+}
+li:hover{
+    background-color: yellowgreen;
+   
+    
+
+}
+.search{
+    float: right;
+    margin:14px auto;
+    padding:0px;
+}
+.search:hover{
+background-color: yellowgreen;
+}

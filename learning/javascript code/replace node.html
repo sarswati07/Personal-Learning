@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            REPLACING A NODE
+        </title>
+        <body>
+            <ul id="myul">
+                <li>item1</li>
+                 <li id="item2">item2</li>
+                 <li>item3</li>
+                  <li>item4</li>
+            </ul>
+            <script>
+                var ul=document.getElementById("myul");
+                var item2=document.getElementById("item2");
+                var newitem=document.createElement("li");
+              var replacednode=  newitem.textContent="itemN";
+                ul.replaceChild(newitem,item2);
+                console.log(ul);
+                console.log(replacednode);
+            </script>
+        </body>
+    </head>
+</html>

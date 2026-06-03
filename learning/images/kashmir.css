@@ -1,0 +1,116 @@
+body{
+    background-image: url("invent.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.navbar{
+    height:200px;
+    width:20%;
+
+
+}
+.main{
+height:20px;
+width:500%;
+margin:2px auto;
+
+}
+ul{
+    display: flex;
+    height:100px;
+    width:100%;
+    justify-content: center;
+    align-items: center;
+
+}
+ul li{ 
+    margin-left: 30px;
+  font-size: 40px;
+  font-family: coursive;
+  display: flex;
+  list-style-type: none;
+  margin-top: -216px;
+  margin-right: 60px;
+}
+ul li a{
+    text-decoration: none;
+    color: whitesmoke;
+}
+ul li a:hover{
+    background-color: rgba(6, 6, 6, 0.5);
+  border-color: white;
+  border-radius: 28px;
+  height: 40px;
+  width: 127px;
+  padding: 20px;
+  margin: 11px;
+    
+}
+.container{
+    height:50px;
+    width:100%;
+    font-family: coursive;
+    font-size: 20px;
+    color: whitesmoke;
+
+}
+h1{
+    
+    height: 145px;
+    font-size: 133px;
+    width: 100%;
+    margin: 20px auto;
+    padding: 20px;
+  }
+  h2{
+    background-color: yellow;
+  height: 76px;
+  width: 308px;
+  margin: 38px;
+  padding: 37px;
+  font-size: 63px;
+  color: black;
+  }
+  h2:hover{
+    background-color: rgba(6, 6, 6, 0.5);
+  color: white;
+
+  }
+  p{
+    font-size: 63px;
+    font-family: coursive;
+    margin: 7px;
+    padding: 34px;
+  }
+
+.logo{
+  color: white;
+  font-size: 30px;
+  margin: 25px;
+    margin-top: 25px;
+  padding: 4px;
+  background-color:orange;
+  width: 258px;
+  height: 53px;
+  margin-top: 27px;
+}
+.register a{
+  color: whitesmoke;
+  font-size: 28px;
+  background-color: orange;
+  text-decoration: none;
+  float: right;
+  padding:12px;
+  margin:12px;
+  margin-top: -206px;
+}
+
+  
+
+
+        
+    
+    
+
+
+

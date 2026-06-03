@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>ADD EVENT LISTERNER </title>
+        <body>
+            <button id="mybtn">CLICK ME</button>
+            <script>
+             //   var btn=document.getElementById("mybtn");
+               // btn.addEventListener ("click", function show(){
+                 //   alert("clicked me");
+                //})
+
+                //or
+
+             //   function show(){
+               //     alert("clicked me");
+               // }
+
+                //var btn=document.getElementById("mybtn");
+                //btn.addEventListener("mouseover" , show);
+
+                //or overwrite listerner
+                function show1(){
+                    alert("hello1");
+                }
+
+                  function show2(){
+                    alert("hello2");
+                }
+
+                var btn=document.getElementById("mybtn");
+            btn.addEventListener("click",show1,false);//bubbling phase enable
+             btn.addEventListener("click",show2,true);//capture phase enable
+             btn.removeEventListener("click",show2,true);
+            </script>
+        </body>
+    </head>
+</html>

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>ELEMENTDEFAULT</title>
+            <body>
+                <div id="mydiv" style="height:100px; width:200px; background-color:burlywood;">
+                     <a href="http://www.geekyshows.com" id="mylink">CLICKME</a>
+                </div>
+
+                <script>
+                    function stopLink(e){
+                        e.preventDefault();
+                        e.stopPropagation();
+                     }
+
+                     function div1(){
+                        this.style.backgroundColor="red";
+                     }
+                    var l=document.getElementById("mylink");
+                    var d=document.getElementById("mydiv");
+                   l.addEventListener("click",stopLink,false);
+                   d.addEventListener("click", div1,false)
+                </script>
+            </body>
+    </head>
+</html>

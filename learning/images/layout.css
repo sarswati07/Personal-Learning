@@ -1,0 +1,36 @@
+*{
+    margin:0px;
+    padding: 0px;
+}
+
+.main{
+    
+   
+    float: left;
+    width:700px;
+
+} 
+img{
+    width:200px;
+    float: left;
+
+
+}
+article{
+    width:180px;
+    float:left;
+    height:180px;
+    padding: 12px;
+
+
+
+}
+.wrapper{
+    width:650px;
+    margin: 50px auto 0px auto;
+   
+}
+.a2{
+    outline: 4px solid red;
+    outline-offset: -4px;
+}

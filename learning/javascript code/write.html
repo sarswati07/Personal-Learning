@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            WRITE METHOD IN JAVASCRIPT
+        </title>
+        <body>
+            <div id="mydiv">
+                <ul id="myul">
+                    <li>item1</li>
+                        <li>item2</li>
+                            <li id="item3">item3</li>
+                                <li>item4</li>
+                                
+                </ul>
+            </div>
+      <input type="button" value="click" onclick= "document.write('i will delete you html huuuhAaaahaaa')">;
+<script>
+   // document.write("<br> heeloo");
+    //document.write("<pre>");
+    //document.writeln("hello");
+   // document.writeln("hello2");
+     // document.write("<pre>");
+
+        //copying node
+  var div=document.getElementById("mydiv");
+        var u=document.getElementById("myul");
+        var duplicateU=u.cloneNode(false);
+           var duplicateU=u.cloneNode(true);
+           div.appendChild(duplicateU);
+        console.log(div);
+
+      
+</script>
+        </body>
+    </head>
+</html>

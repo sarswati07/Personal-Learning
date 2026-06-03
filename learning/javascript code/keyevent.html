@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>KEY EVENT IN JAVASCRIPT</title>
+    <body>
+    NAME<input type="text" id="mytext">
+    <script>
+        var text=document.getElementById("mytext");
+         function key(e){
+            console.log(e.type+""+e.keyCode+""+String.fromCharCode(e.keyCode));
+         }  
+         text.addEventListener("keydown",key,false);
+          text.addEventListener("keypress",key,false);
+           text.addEventListener("keyup",key,false);
+           
+         </script>
+    </body>
+
+</head>
+</html>

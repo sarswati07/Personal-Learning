@@ -1,0 +1,17 @@
+body{
+    background-image:url("boy.jpg.jpg");
+    background-repeat: no-repeat;
+    background-size:cover;
+    
+
+    
+}
+.box{
+    border: 2px solid black;
+    color:white;
+   height: 100%;
+   width: 100%;
+   border: dotted;
+   background-image: url("cat.jpg");
+   background-image:cover;
+}

@@ -1,0 +1,162 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+.container{
+  
+    max-width: 50%;
+    justify-content: space-between;
+    align-items: center;
+    margin:0 auto;
+}
+.container img{
+    width:100%;
+    overflow: hidden;
+
+}
+.content{
+    height: 62px;
+  width: 100%;
+  margin-top: -4px;
+  background-color: black;
+}
+ h2{
+top:26%;
+left:31%;
+position: relative;
+  color: white;
+  
+}
+.container-2{
+    max-width: 50%;
+    justify-content: space-between;
+    align-items: center;
+    margin:0 auto;
+    display: flex;
+}
+
+.card1-container{
+
+    height: 370px;
+  width: 214px;
+}
+.card1{
+    height: 206px;
+  width: 196px;
+
+  
+}
+.card1 img{
+    height: 203px;
+  width: 210px;
+}
+.card1-text{
+  height: 158px;
+  width: 195px;
+}
+.card1-text h4{
+    margin-left: 10px;
+
+}
+
+.card2-container{
+  height: 371px;
+  width: 197px;
+  margin-left: 372px;
+  margin-top: -208px;
+  
+}
+.card2{
+    height:203px;
+    width:196;
+}
+.card2 img{
+
+    height: 203px;
+  width: 193px;
+  }
+
+.card2-text{
+    height: 158px;
+  width: 195px;
+}
+.card2-text h4{
+    margin-left: 10px;
+}
+
+.card3-container{
+
+    height: 373px;
+  width: 193px;
+  margin-left: 691px;
+  margin-top: -372px;
+  
+}
+.card3{
+    
+    height:203px;
+    width:196;
+}
+.card3 img{
+    height: 209px;
+  width: 189px;
+}
+.card3-text h4{
+  text-align: center;
+  margin-left:10px;
+}
+  
+footer{
+
+  height: 142px;
+  width: 880px;
+  display: flex;
+  text-align: center;
+}
+.box1{
+  font-family: coursive;
+  justify-content: space-between;
+  height: 139px;
+  width: 428px;
+  background-color: green;
+  color:white;
+  text-align: center;
+}
+.box1 h5 {
+  
+  font-size: 40px;
+  padding: 8px;
+  margin: 5px;
+}
+
+.box1 p{
+ 
+
+  font-size: 19px;
+  padding: 5px;
+  margin: 5px;
+}
+
+.box2{
+background-color: maroon;
+  border:2px solid green;
+ height: 139px;
+  width: 443px;
+  color:whitesmoke;
+}
+
+.box2 h5 {
+
+  
+  margin:10px;
+  font-size: 40px;
+}
+
+
+.box2 p{
+  font-size: 19px;
+  padding: 0px;
+  margin: 0px;
+}
+

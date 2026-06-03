@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>ROWS ELEMENT IN JAVASCRIPT</title>
+        <body>
+            <p id="myp">THIS IS <span>PARA</span> <em>graph</em></em></p>
+            <table border="1px" id="mytable">
+                <caption>MY TABLE</caption>
+                <thead id="mythead">
+                    <tr>
+                        <th>ID </th>
+                        <th> COURSE</th>
+                        <th>  NAME </th>
+                    </tr>
+                    <tbody id="mytbody">
+                        <tr>
+                            <td>11</td>
+                             <td>PHP</td>
+                              <td>SONAM</td>
+</tr>
+<tr>
+                               <td>22</td>
+                             <td>JAVASCRIPT</td>
+                              <td id="mytd">JIVI</td>
+                        </tr>
+
+                        <tr>
+                               <td>33</td>
+                             <td>HTML</td>
+                              <td>MOHIT</td>
+                        </tr>
+
+                        <tr>
+                               <td>44</td>
+                             <td>CSS</td>
+                              <td>NISHANT</td>
+                        </tr>
+                    </tbody>
+                </thead>
+            </table>
+
+            <script>
+                var p=document.getElementById("myp");
+                p.textContent="uttu"
+                console.log(p);
+                var table=document.getElementById("mytable");
+                var row=table.rows;
+                var deletecell=row[0].deleteCell(0);
+           //  var newcell=   row[0].insertCell(3);
+//newcell.innerHTML="hello"
+             //to excess the length of cell 
+    
+             //   console.log(row[2].cells.length);
+
+             //to excess the which data is written in cell
+             //  console.log(row[4].cells[1]);
+
+             //to target the named id item 
+               //   console.log(row[2].cells.namedItem("mytd"));
+
+               //to eacess the only info of cell
+               //   console.log(row[0].cells[1].innerHTML);
+
+               //to modify the data
+               //   row[4].cells[2].innerHTML="GEEKYSHOWS";
+
+
+            </script>
+        </body>
+    </head>
+</html>

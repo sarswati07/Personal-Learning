@@ -1,0 +1,12 @@
+.box{
+background-color:yellowgreen;
+    color:black;
+    border: dotted;
+    background-clip: content-box;
+    height:300px;
+    width:500px;
+    overflow: auto;
+    background-attachment: fixed;
+    
+    
+}

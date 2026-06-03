@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>DOM CSS SELECTOR</title>
+        <body>
+            <h1 title="myheading">HEADING 1</h1>
+            <img src="cute.jpg" width="10%" height="10%">
+            <img src="js.jpg" width="10%" height="10%">
+
+            <div>
+                <ul id="myul">
+                    <li class="game">ITEM 1</li>
+                     <li class="supergame">ITEM 2</li>
+                      <li class="game-super">ITEM 3</li>
+                       <li class="super-game">ITEM 4</li>
+                        <li class="game super">ITEM 5</li>
+                         <li class="super game">ITEM 6</li>
+                          <li class=" super">ITEM 7</li>
+                       
+                </ul>
+            </div>
+
+            <p title="mypara1"  class="red black">THIS IS A PARGRAGH 1</p>
+               <p  title="mypara2" class="red">THIS IS A PARGRAGH 2</p>
+              <p  title="mypara3" class="black">THIS IS A PARGRAGH 3</p>
+                 <p  title="mypara4" id="book">THIS IS A PARGRAGH 4</p>
+<p>PARGRAGH 5</p>
+
+               <h3 class="red">HEADING3</h3>    
+                <h4 id="book">HEADING4</h3>    
+
+                <script>
+
+                    //element selector
+                   // var list=document.querySelectorAll("p");
+                   // console.log(list);
+                     // console.log(list.length);
+                       // console.log(list[3]);
+
+                    
+                    //group selector
+                   //  var list=document.querySelectorAll("div ,p,li");
+                    //console.log(list.length);
+
+                  
+                     //universal selector
+                    // var list=document.querySelectorAll("*");
+                     //console.log(list);
+
+
+                     // universal style or class selector
+                   //   var list=document.querySelectorAll(".game");
+                     //console.log(list);
+
+                     //element specific style class
+                    //  var list=document.querySelectorAll("p.red.black");
+                    // console.log(list);
+
+                   //ID SELECTOR
+                    // var list=document.querySelectorAll("h4#book");
+                     //console.log(list);
+               
+                     //attribute selector
+                 //    var list=document.querySelectorAll("p[title]");
+                   //  console.log(list);
+
+                   //more specific with value
+                    // var list=document.querySelectorAll("p[title= mypara1]");
+                    // console.log(list);
+
+                    //img attribute
+                    //  var list=document.querySelectorAll("img[width='10%'][height='10%']");
+                    // console.log(list);
+
+                    //jisme value m game ho
+                     // var list=document.querySelectorAll("[class~=game]");
+                     //console.log(list);
+
+                     //jisme value m game ho or hypen mai ho
+                    // var list=document.querySelectorAll("[class|=game]");
+                    // console.log(list);
+
+                    //jisme game se strt ho bus
+
+                  //   var list=document.querySelectorAll("[class^=game]");
+                    // console.log(list);
+
+
+                    //end mai sirf game ho
+                  //  var list=document.querySelectorAll("[class$=game]");
+                    // console.log(list);
+//jisme value sirf ga ho
+                 //   var list=document.querySelectorAll("[class*=ga]");
+                   //  console.log(list);
+
+                   //psuedo class
+                  // var list=document.querySelectorAll("li:first-child");
+                    // console.log(list);
+
+                  //  var list=document.querySelectorAll(":first-child");
+                    // console.log(list);
+
+                  //    var list=document.querySelectorAll("li:last-child");
+                    // console.log(list);
+
+                   //   var list=document.querySelectorAll(":last-child");
+                     //console.log(list);
+
+                       var list=document.querySelectorAll("li:nth-child(7)");
+                     console.log(list);
+               </script>
+        </body>
+    </head>
+</html>

@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<head>
+    <title>prototype in javascript</title>
+    <body>
+        <script>
+          //  var mobile=function(model_no){
+//this.model=model_no;
+//this.price=3000;
+  //          };
+    //        var samsung=new mobile("galaxy"); //instance member
+      //      var nokia=new mobile("3456");
+
+        //    mobile.prototype.color="white" //prototype member
+          //  document.write(nokia.color);
+             
+            //console.log(samsung);
+             //console.log(nokia);
+
+
+//console.log(Object.prototype);
+  //var b={};
+ // console.log(Object.getPrototypeOf(b));
+  //console.log(Object.getPrototypeOf(Object.prototype));
+
+  //var b=new Object();
+  //console.log(Object.getPrototypeOf(Object.prototype));
+  //var b= new Array();
+  //console.log(Object.getPrototypeOf(b));
+ //console.log(Object.getPrototypeOf(Array.prototype));
+  //console.log(Object.getPrototypeOf(Object.prototype));
+
+ // function Mobile(){
+
+  //}
+  //console.log(Mobile.prototype);
+
+  //var lg=new Mobile();
+  //console.log(lg._proto_);
+
+  //console.log(mobile.prototype === lg._proto_)
+
+
+ // function Mobile(){
+
+  //};
+
+  //Mobile.prototype.a=10;
+  //var lg=new Mobile();
+  //console.log(lg.a);
+
+ // function Mobile(){
+//this.a=20;
+  //};
+//Mobile.prototype.a=10;
+//var lg=new Mobile();
+//console.log(lg.a);
+
+
+//super class
+//var Mobile =function(){
+  //this.a=10;
+//};
+//Mobile.prototype.z=30;
+
+//sub class
+//var Samsung=function(){
+  //Mobile.call(this);
+  //this.b=20;
+//};
+
+//prototype inheritance;
+//Samsung.prototype=Object.create(Mobile.prototype);
+//Samsung.prototype.constructor=Samsung;
+
+//var s=new Samsung();
+//document.write(s.a+"<br>");
+//document.write(s.b+"<br>");
+//document.write(s.z+"<br>");
+
+
+//super class
+//var Mobile=function(){
+
+//};
+
+//prototype function
+//Mobile.prototype.getmodel=function(){
+  //return this.model;
+//}
+//sub class
+//var Samsung=function(model,price){
+  //this.model=model;
+  //this.price=price;
+//}
+
+//var Lenovo=function(model){
+  //this.model=model;
+//}
+//inheritance
+//Samsung.prototype=Object.create(Mobile.prototype);
+//Samsung.prototype.constructor=Samsung;
+
+//Lenovo.prototype=Object.create(Mobile.prototype);
+//Lenovo.prototype.constructor=Lenovo;
+
+//var galaxy=new Samsung("galaxy",4000);
+//var phab2=new Lenovo("Phab 2");
+//console.log=(galaxy.getmodel());
+//console.log=(phab2.getmodel());
+
+
+
+//function extend
+function extend(Child,Parent){
+  Child.prototype=Object.create(Parent.prototype);
+  Child.prototype.constructor=Child;
+};
+
+//super class
+var Mobile=function(){
+
+};
+// prototype function
+Mobile.prototype.show=function(){
+return "super class method"
+};
+
+//sub class
+var Samsung= function(){
+
+}
+//sub class extending super class
+extend(Samsung,Mobile);
+
+Samsung.prototype.show=function(){
+  return "sub class method"
+}
+var sam= new Samsung();
+var mob=new Mobile();
+
+document.write(sam.show());
+document.write(mob.show());
+  </script>
+    </body>
+</head>

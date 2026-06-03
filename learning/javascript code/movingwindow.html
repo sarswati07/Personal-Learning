@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            MOVING WINDOW IN JAVASCRIPT
+        </title>
+        <body>
+            <input type="button" id="myopen" value="openwindow">
+             <input type="button" id="mymove" value="movewindow">
+             <script>
+                function openwin(){
+                    window.open("","newWindow","height=200px width=300px")
+                }
+
+                function movewin(){
+                    window.moveBy(200,200);
+                    window.focus();
+                }
+             var window=document.getElementById("myopen");
+             window.addEventListener("click",openwin);
+
+             var window1=document.getElementById("mymove");
+             window1.addEventListener("click",movewin);
+             </script>
+        </body>
+    </head>
+</html>

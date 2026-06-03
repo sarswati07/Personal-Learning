@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+><html>
+    <head>
+        <title>
+            NODETYPEVALUENAME  </title>
+            <body>
+                <h1 id="myid">WE ARE LEARNING  <!-- this is the comment --></h1>
+                <p id="myid1">I AM PARAGRAPh</p>
+
+                <script>
+
+                    //document
+                    document.write("-------Document------ <br>");
+                    document.write(document.nodeName +"<br>");
+                       document.write(document.nodeValue+"<br>");
+                          document.write(document.nodeType +"<br>");
+                           
+                       console.log(document.nodeName +"<br>");
+                        console.log(document.nodeValue +"<br>");
+                         console.log(document.nodeType+"<br>");
+
+                         //element
+                         var elm=document.getElementById("myid");
+                           document.write("-------ELEMENT------ <br>");
+                    document.write(elm.nodeName +"<br>");
+                       document.write(elm.nodeValue+"<br>");
+                          document.write(elm.nodeType +"<br>");
+
+                     console.log(elm.nodeName +"<br>");
+                        console.log(elm.nodeValue +"<br>");
+                         console.log(elm.nodeType+"<br>");
+
+                         //text
+                         var txt=document.getElementById("myid");
+                     document.write( txt.firstChild.nodeName +"<br>");
+                       document.write( txt.firstChild.nodeValue+"<br>");
+                          document.write( txt.firstChild.nodeType +"<br>");
+
+                     console.log( txt.firstChild.nodeName +"<br>");
+                        console.log( txt.firstChild.nodeValue +"<br>");
+                         console.log( txt.firstChild.nodeType+"<br>");
+
+
+                         //comment
+                             var txt=document.getElementById("myid");
+                     document.write( txt.firstChild.nextSibling.nodeName +"<br>");
+                       document.write( txt.firstChild.nextSibling.nodeValue+"<br>");
+                          document.write( txt.firstChild.nextSibling.nodeType +"<br>");
+
+                     console.log( txt.firstChild.nextSibling.nodeName +"<br>");
+                        console.log( txt.firstChild.nextSibling.nodeValue +"<br>");
+                         console.log( txt.firstChild.nextSibling.nodeType+"<br>");
+                </script>
+            </body>
+    </head>
+</html>

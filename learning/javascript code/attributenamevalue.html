@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>attribute name value</title>
+        <body>
+            <h1 id="myid" class="myclass">WE ARE LEARNING Js</h1>
+                <!-- this is my comment -->
+                 <p id="myid">my PARAGRAPh</p>
+
+                 <script>
+                //    var result=document.getElementById("myid");
+                // var attr=result.attributes[0].nodeName ;
+                  //   var attr=result.attributes[0].nodeValue;
+                  //  document.write(attr);
+
+                   // var result=document.getElementById("myid");
+                   // document.write(result.attributes[0].nodeName+"=");
+                    //  document.write(result.attributes[0].nodeValue +"<br>");
+                     //  document.write(result.attributes[1].nodeName+"=");
+                     // document.write(result.attributes[1].nodeValue);
+
+
+                     //easiest wayy
+                     //properties name,value
+
+           //          var result=document.getElementById("myid");
+             //         document.write (result.attributes[0].name +"=");
+               //        document.write (result.attributes[0].value +"<br>");
+                 //       document.write (result.attributes[1].name +"=");
+                   //      document.write (result.attributes[1].value);
+
+
+                   //for loop
+                   var result=document.getElementById("myid");
+                   var length=result.attributes.length;
+                   for(let i=0;i<length;i++){
+                    document.write(result.attributes[i].name +"=");
+                      document.write(result.attributes[i].value+"<br>");
+                   }
+                  
+                 </script>
+
+            
+        </body>
+    </head>
+</html>

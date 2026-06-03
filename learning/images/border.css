@@ -1,0 +1,7 @@
+.box{
+    
+    border-color: blue;
+    border-width:  10px;
+    border-style: outset;
+    margin: 200px auto;
+}

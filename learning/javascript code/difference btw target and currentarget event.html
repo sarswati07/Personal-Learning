@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+,<html>
+    <head>
+        <title>DIFFERENCE  BETWEEN IN TARGET AND CURRENT TARGET EVENT</title>
+        <style>
+            #one{
+                background-color: orange;
+                width:400px;
+                height: 400px;
+            }
+              #two{
+                background-color: rgb(98, 197, 237);
+                width:300px;
+                height: 300px;
+            }
+              #three{
+                background-color: rgb(236, 185, 235);
+                width:200px;
+                height: 200px;
+            }
+              #four{
+                background-color:yellow;
+                width:100px;
+                height: 100px;
+            }
+        </style>
+        <body>
+            <div id="one" data-name="1">1
+             <div id="two" data-name="2">2
+              <div id="three" data-name="3">3
+               <div id="four" data-name="4">4
+          </div>
+          </div>
+          </div>
+          </div>
+          <script>
+            document.getElementById("one").addEventListener("click",function(e){
+                console.log("1");
+             console.log('target = '+ e.target.dataset.name);
+             console.log('Current-Target='+e.currentTarget.dataset.name);
+            },false);
+
+              document.getElementById("two").addEventListener("click",function(e){
+                console.log("2");
+             console.log('target = '+ e.target.dataset.name);
+             console.log('Current-Target='+e.currentTarget.dataset.name);
+            },false);
+
+
+              document.getElementById("three").addEventListener("click",function(e){
+                console.log("3");
+             console.log('target = '+ e.target.dataset.name);
+             console.log('Current-Target='+e.currentTarget.dataset.name);
+            },false);
+
+
+              document.getElementById("four").addEventListener("click",function(e){
+                console.log("4");
+             console.log('target = '+ e.target.dataset.name);
+             console.log('Current-Target='+e.currentTarget.dataset.name);
+            },false);
+          </script>    
+        </body>
+            
+        
+    </head>
+</html>

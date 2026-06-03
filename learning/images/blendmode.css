@@ -1,0 +1,9 @@
+body{
+    background-image: url("night1.jpg"),url("agriculture.jpg")
+    ,linear-gradient(yellow,blue);
+    
+    background-size: cover;
+    background-blend-mode: multiply;
+
+   
+}

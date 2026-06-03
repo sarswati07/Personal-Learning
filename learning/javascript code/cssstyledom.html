@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>CSS STYLE DECALARATION</title>
+        <body>
+            <p id="myp" class="myclass" style="background-color: yellow ;color :black !important
+            ">PARAGRAPH</p>
+            <script>
+                var p=document.getElementById("myp");
+            var css=p.style;
+                 
+               // css.cssText="font-size:50px ;color:blue;"
+            //   var css=p.style.length;
+             //    var css=p.style.item(0);
+            
+                    //var prop=css.getPropertyValue("color");
+                  //  var prop=css.removeProperty("color");
+                  var prop=css.setProperty("font-size" ,"90px","important");
+                  var proppriority=css.getPropertyPriority("color");
+console.log(p);
+console.log(css);
+console.log(proppriority);
+            </script>
+        </body>
+    </head>
+</html>

@@ -1,0 +1,18 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+
+}
+.container{
+    background-color: rgb(191, 192, 192);
+    min-height: 100vh;
+}
+.box{
+    display: flex;
+  border: 10px solid black;
+  height: 400px;
+  width: 331px;
+  margin: 0 auto;
+  background-color:whitesmoke;
+}

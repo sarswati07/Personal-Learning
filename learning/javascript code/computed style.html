@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>computed style</title>
+        <style>
+            .myclass2{
+                font-style: italic;
+                color:yellowgreen
+            }
+
+        </style>
+        <body>
+            <p id="myp" class="myclass2" style="font-size: 50px;">PARAGRAPH</p>
+            <script>
+            var p=document.getElementById("myp");
+          var computerstyle=  window.getComputedStyle(p);
+
+          var css=p.style;
+          css.color='red';
+         
+          console.log(css.fontSize);
+          console.log(css.fontStyle);
+
+          
+          console.log( computerstyle);
+            console.log( computerstyle.fontStyle);
+
+           
+            </script>
+            
+        </body>
+    </head>
+</html>

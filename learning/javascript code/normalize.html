@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>NORMALIZE TEXT</title>
+        <body>
+            <div id="myid">
+                <h1>we are learning</h1>
+                <h1>I AM javascript</h1>
+                </div>
+
+            <script>
+                var ele=document.getElementById("myid");
+
+                ele.appendChild(document.createTextNode("hello"));
+
+                 ele.appendChild(document.createTextNode("my name"));
+                  ele.appendChild(document.createTextNode(" is geekyshows"));
+                
+                  ele.normalize();
+
+console.log(ele.childNodes);
+            </script>
+
+            
+            
+        </body>
+    </head>
+</html>

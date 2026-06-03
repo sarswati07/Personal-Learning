@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>APPENDING DOCUMENT FRAGMENT H1 P</title>
+        <body>
+            <div id="myid">
+                <h1>learning javascript</h1>
+                <h1> i am em</h1>
+
+            </div>
+<script>
+    var id=document.getElementById("myid");
+    var doc=document.createDocumentFragment();
+    var h2=document.createElement("h2");
+    var p=document.createElement("p");
+
+   h2.textContent="h2 from js"
+   p.textContent="p from js"
+
+doc.appendChild(p);
+doc.appendChild(h2);
+id.appendChild(doc);
+
+console.log(doc);
+
+
+</script>
+        </body>
+    </head>
+</html>

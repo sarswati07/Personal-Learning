@@ -1,0 +1,8 @@
+.box{
+border:40px solid black;
+
+margin:30px auto;
+border-image:url("design.jpg");
+border-image-slice:20 ;
+
+}

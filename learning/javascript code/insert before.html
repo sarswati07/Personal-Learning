@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>INSERT BEFORE A ELEMENT</title>
+        <body>
+            <div>
+                <ul id="myul">
+                    <li>MY JQUERY</li>
+                     <li id="myangular">ANGULAR</li>
+                      <li id="myreact">MY REACT</li>
+                      <li id="myd3">D3</li>
+                    
+                </ul>
+            </div>
+            <script>
+                //geting the id
+                var ul=document.getElementById("myul");
+                //creating new node/element 
+                var newnode=document.createElement("li");
+
+                //adding text to new element
+                newnode.textContent="heelo"
+
+                //place we want the new element
+                 var refnode=document.getElementById("myangular");
+
+                 //parentnode.insertbefore(newnode, refrenance node);
+                 ul.insertBefore(newnode,refnode);
+            
+                 console.log(ul);
+
+            </script>
+        </body>
+    </head>
+</html>

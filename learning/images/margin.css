@@ -1,0 +1,39 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.main{
+    border:2px solid black;
+    margin: 50px auto;
+    width: 100%;
+    
+}
+.main img{
+    margin: 25px auto;
+    min-width: 600px;
+
+   
+    
+    
+}
+h1{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-style: italic;
+    margin:auto
+}
+.main h1{
+    text-align: center;
+    margin:40px auto;
+    padding:20px;
+}
+article{
+    text-align: center;
+min-width: 100px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin: 20px auto;
+    
+} 
+.wrapper{
+    margin: 60px auto;
+    width:600px;
+}

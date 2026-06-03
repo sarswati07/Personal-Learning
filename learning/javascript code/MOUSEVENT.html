@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            INPUT TYPE MOUSE EVENT
+        </title>
+        <body>
+            NAME<input type="text" id="mytext">
+            <script>
+                function colorOrange(e){
+                    text.style.backgroundColor="orange";
+                }
+                function colorWhite(e){
+                    text.style.backgroundColor="white";
+                }
+             var text=document.getElementById("mytext");
+             //text.addEventListener("mouseover",colorOrange,false);
+             // text.addEventListener("mouseout",colorWhite,false);
+              //text.addEventListener("focus",colorOrange,false);
+              // text.addEventListener("blur",colorWhite,false);
+               text.addEventListener("focusin",colorOrange,false);
+                text.addEventListener("focusout",colorWhite,false);
+
+            </script>
+        </body>
+
+    </head>
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>DIFFDERENCE BTW HTML AND DOM</title>
+        <body>
+            <h id="myh1"> </h>
+<p id="myp" title="para" class="myclass">MYPARAGRAPH</p>
+<script>
+  //  var p=document.getElementById("myp");
+    //console.log(Object.prototype.toString.call(p));
+//console.log(p.className);
+//console.log(p.id);
+  // console.log(p.title);
+
+   //attributes
+   //console.log(p.attributes);
+   // console.log(p.attributes[0]);
+     //console.log(p.attributes[1]);
+     // console.log(p.attributes[2]);
+
+     //set attribute
+     var p=document.getElementById("myp");
+     console.log(p);
+     p.setAttribute("class", "myclass1");
+     var getatt=p.getAttribute("class");
+     console.log(getatt);
+
+</script>
+        </head>
+</html>

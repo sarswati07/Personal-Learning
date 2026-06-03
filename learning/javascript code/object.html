@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            value and key assigning
+        </title>
+        <body>
+            <script>
+                //declaration
+                //var fees={};
+                //fees.rahul=100;
+                //fees.sneha=200;
+                //fees.rohan=300;
+                //fees.tara=400;
+             //fees.total=function(){return(100+200+300+400);};
+             //document.write(fees.total());
+
+             //decalaration intializing
+
+             //var fees={rahul:100 , vidhya:200, tara:300};
+             //fees.total= function(){return(100+200+300 );};
+             //document.write(fees.total());
+
+         //    var fees={rahul:100, sonam:200};
+          //   document.write( fees.rahul+""+fees.sonam+ "<br>");
+            //console.log(fees);
+
+             //fees.sumit=500;
+             //document.write(fees.sumit+""+ fees.sonam+""+ fees.rahul+"<br>");
+
+             //deleting property
+          //   var fees={rahul:100, sumit:200};
+            // document.write(fees.rahul+""+fees.sumit);
+             //console.log(fees);
+           //  delete fees.rahul;  
+         //    document.write(fees.rahul+""+fees.sumit);  
+            
+//factory function
+//var samsung= mobile();
+//document.write(samsung.model+""+ samsung.price());
+
+ //function mobile()
+ //{
+ //return{
+  //  model:"galaxy",
+   // price: function(){return "price rs:3000";}
+ //}
+//}
+
+
+ //var samsung=mobile('galaxy');
+ //var lg=mobile( "3412");
+ //var nokia=mobile(" 5678");
+ //document.write(samsung.model+""+samsung.price()+"<br>");
+ //document.write(lg.model+""+lg.price()+ "<br>");
+ //document.write(nokia.model+""+nokia.price()+ "<br>");
+ 
+
+ //function mobile(model_no){
+   // return{model:model_no,
+     //   price:function(){return "price RS:5000";}
+    //}
+ //}
+   //constructor with parameter
+
+  // var samsung=new mobile("galaxy");
+   //var nokia=new mobile("3456");
+   //var lg=new mobile("7890");
+   
+  // samsung.price();
+   //nokia.price();
+   //lg.price();
+
+//function mobile(model_no){
+  //  this.model=model_no,
+    //this.price=function(){
+      //  document.write(model_no +"price rs:5000" +"<br>");
+    //}
+//}
+ //how to check the function exist
+
+// var samsung=new mobile("galaxxy");
+ //var nokia =new mobile("3456");
+ 
+ //function mobile(model_no){
+   // this.model=model_no
+   // this.memory=4;
+ //}
+ 
+ 
+//if(typeof nokia.memory!=='undefined'){
+  //  document.write("available");
+//}
+//else{
+  //  document.write("doesnt exist");
+//}
+
+//for in loop 
+//var samsung= new(mobile);
+//var nokia = new(mobile);
+
+//function mobile(model_no){
+//this.model="model_no",
+//this.color="white",
+//this.ram="34gb",
+//this.price=function(){
+  //document.write(this.model+""+"price is Rs:5000");
+//};
+//}
+ //for(var key in nokia){
+//if(typeof nokia  [key]  !=="function"){
+ //document.write(key+ nokia [key]+"<br>");
+//}
+
+  //       }
+
+//var mobile=function(model_no ,sprice){
+  //this.model=model_no;
+  //this.color="white";
+  //this.price=3000;
+  //this.sp=sprice;
+  //this.sellingprice=function(){
+    //return(this.price+this.sp);
+  //};
+
+  //this.data=function(){
+    //document.write("model no:"+this.model+"price:"+this.sellingprice());
+  //}
+//};
+//var samsung=new mobile("galaxy",4000);
+//var nokia=new mobile("3456",6000);
+//nokia.data();
+
+
+//private property assesing from outside
+
+var mobile=function(model_no ,sp){
+  this.model=model_no;
+  this.color="white";
+  var price=3000;
+  this.sellingprice=function(){
+    return(price);
+  }
+}
+
+var samsung=new mobile("galaxy",6000);
+var nokia=new mobile("3456",7000);
+document.write(nokia.sellingprice());
+
+
+
+         </script>
+        </body>
+    </head>
+</html>

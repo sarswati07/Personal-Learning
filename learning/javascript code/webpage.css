@@ -1,0 +1,42 @@
+*{
+    margin:0px;
+    padding:0px;
+    box-sizing: 0px;
+}
+
+header{
+        
+        height:45px;
+}
+ h1{
+ font-family: arial;
+  color: rgb(27, 150, 198);
+  font-style: bold;
+  margin-left: 33%;
+  font-size: 43px;
+}
+
+.navbar{
+    height: 50px;
+    width:100%;
+    background-color: black;
+    border:2px solid rgb(199, 44, 44);
+    margin: auto;
+}
+ul{justify-content: center;
+    align-items: center;
+    display:flex;
+    float: left;
+
+}
+ul li{
+    list-style-type: none;
+  margin-left: 83px;
+  font-size: 28px;
+  margin-top: 6px;
+
+}
+ul li a{
+    text-decoration: none;
+    color:white;
+}

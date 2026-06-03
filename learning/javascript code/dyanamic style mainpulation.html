@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+
+            .class1{
+                background-color: blueviolet;
+            }
+            .class2{
+                background-color: yellowgreen;
+            }
+        </style>
+        <title>DYNAMIC STYLE MAINUPULATION</title>
+        <body>
+            <p id="myp"  class= "class1"style="color:white; ">paragraph</p>
+            <script>
+                var p=document.getElementById("myp");
+                p.className="class2";
+                console.log(p);
+            </script>
+           
+        </body>
+    </head>
+</html>

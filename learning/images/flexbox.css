@@ -1,0 +1,24 @@
+.container{
+    display: flex;
+    border:2px solid black;
+    height:260px;
+    width:100%;
+    /* flex-direction: column-reverse; */
+    /* justify-content: center; */
+    /* justify-content: flex-end; */
+    /* justify-content: flex-start; */
+    /* align-items: center; */
+    /* align-items: flex-end; */
+    /* align-items: flex-start; */
+
+    
+}
+.item{
+background-color: rgb(226, 138, 218);
+height:220px;
+width:150px;
+align-items: center;
+margin:12px;
+border:2px solid whitesmoke;
+
+}

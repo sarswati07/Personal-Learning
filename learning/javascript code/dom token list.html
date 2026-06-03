@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>DOM TOKEN LIST</title>
+        <style>
+            .myclass1{
+                background-color: violet;
+            }
+            .myclass2{
+                background-color: greenyellow;
+            }
+        </style>
+        <body>
+            <p id="myp" class="myclass2 myclass3" style="color:black;">PARAGRAPH</p>
+            <script>
+                var p=document.getElementById("myp");
+           //   var tokenlist  =p.classList.length;
+              // var tokenlist  =p.classList.value;
+             //  var tokenlist  =p.classList.item(1);
+
+                var tokenlist  =p.classList;
+             //  tokenlist.add("myclass5")
+             // tokenlist.remove("myclass3")
+             //  tokenlist.replace("myclass2" ,"myclass1")
+             var c=   tokenlist.contains("myclass5")
+                console.log(c);
+                
+            </script>
+        </body>
+    </head>
+</html>

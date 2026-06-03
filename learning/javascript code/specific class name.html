@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title class="geek">SPECIFIC CLASS NAME</title>
+        <body>
+            <h1> we are learning </h1>
+            <h1 class="geek myclass">subcribe geekyshows</h1>
+            <h2>now</h2>
+            <p class="geek">heelo
+                <span>geekyshows </span>
+                <em>world</em>
+                <span>youtube</span>
+                </p>
+                <p class="myclass">geekyshows
+<span>bye</span>
+                </p>
+                  <div id="show">
+                    <p>1st div para</p>
+                    <p class="geek">2ND PARA 
+                        <span class="myspan">inside</span>
+                        <em>div  </em></p>
+
+                  </div>
+
+                  <p id="show1">i am the paragraph</p>
+                  <div id =show2>iam something div</div> 
+                <script>
+
+                
+                  //  var show=document.getElementById("show");
+                  //  var result=show.getElementsByClassName("geek");
+                   // document.write(result);
+                   // console.log(result);
+
+                 //  var show=document.getElementsByClassName("geek").length;
+                   //document.write(show);
+                   //console.log(show);
+//or
+//var show=document.getElementsByClassName("geek");
+//var data=show.length;
+//document.write(show);
+//document.write(data);
+//console.log(show);
+
+//loop
+//var show=document.getElementsByClassName("geek")[1];
+//document.write(show);
+//console.log(show);
+///loop 
+//var data=document.getElementsByClassName("geek");
+//var length=data.length;
+//for loop
+//for(let i=0;i<length;i++){
+  //  var result=document.getElementsByClassName("geek")[i];
+    //document.write(result);
+    //console.log(result);
+//}
+
+//query css selsectors
+
+
+//element selector
+//var result=document.querySelector("p, h1 ");
+//document.write(result);
+//console.log(result);
+
+//id selector
+//var result=document.querySelector("#show1 ");
+//document.write(result);
+//console.log(result);
+
+//class selector
+//var saras=document.querySelector(".geek, .myclass");
+//document.write(saras);
+//console.log(saras);
+
+
+//element selector all
+
+//var saras=document.querySelectorAll("p, h1");
+//document.write(saras);
+//console.log(saras);
+
+
+//id seelctor all
+//var saras=document.querySelectorAll("#show1");
+//document.write(saras);
+//console.log(saras);
+
+//class all selector
+//var saras=document.querySelectorAll(".geek");
+//document.write(saras);
+//console.log(saras);
+
+//attribute selector
+//var saras=document.querySelectorAll("div[id='show2']");
+//document.write(saras);
+//console.log(saras);
+
+  //  var saras=document.getElementById("show");
+                   // var span=saras.querySelectorAll("span.myspan");
+                   // document.write(span);
+                   // console.log(span);
+
+//or
+
+//var result=document.querySelectorAll("#show> .geek> span.myspan");
+//document.write(result);
+//console.log(result);
+
+   // var data=document.querySelectorAll(".geek");
+    //var len=data.length;               
+     //document.write(len);
+     // document.write(data);
+//   console.log(data);
+
+
+//loop
+var saras=document.querySelectorAll(".geek");
+var length=saras.length;
+for(let i=0;i<length;i++){
+    var result=document.querySelectorAll(".geek")[i];
+    document.write(result);
+    console.log(result);
+}
+
+
+                </script>
+
+
+        
+        </body>
+
+    </head>
+</html>

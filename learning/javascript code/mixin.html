@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>MIXIN/COMPOSITION</title>
+        <body>
+            <script>
+               // var eating={
+                 //eat:   function(){
+                      //  return "i can eat <br>"
+                   // }
+                //}
+
+                 //var walking={
+                 //walk:   function(){
+                   //     return "i can walk <br>"
+                   // }
+               // }
+
+                 //var talking={
+                 //talk:   function(){
+                   //     return "i can talk <br>"
+                    //}
+                //}
+//var robot=Object.assign({},walking,talking);
+  //              var rahul=Object.assign({}, eating ,walking, talking);
+    //            document.write(rahul.eat())
+      //           document.write(rahul.walk())
+        //          document.write(rahul.talk())
+          //         document.write(robot.walk())
+            //        document.write(robot.talk())
+
+
+            //in short for 100 human same function
+
+
+     //         function mixin(target,...sources){
+       //      Object.assign(target,...sources)
+         //     }
+           //  var eating={
+             //   eat:function(){
+               // return "i can eat <br>"}
+               
+            //}
+
+            //var walking={
+              //  walk:function(){
+               // return "i can walk <br>"}
+               
+            //}
+            //var talking={
+              //  talk:function(){
+                //return "i can talk <br>"}
+               
+            //}
+ //var human=function(){
+
+
+ //};
+ //var robot=function(){
+
+ //};
+
+ 
+           
+  // mixin(human.prototype, eating,walking,talking);
+    // mixin(robot.prototype, eating,walking,talking);
+//var rahul=new human();
+//var robot =new robot();
+             
+ 
+ //document.write(rahul.eat());
+ //document.write(rahul.walk());
+ //document.write(rahul.talk());
+//document.write(robot.walk());
+ //document.write(robot.talk());
+
+ //class Mobile{
+   // constructor(){
+     //   this.a=12
+       // this.show=function(){
+         //   return "intance member"
+
+        //}
+    //}
+
+ //display(){
+   // return "prototype member"
+
+ //};
+//}
+
+ //var nokia= new Mobile();
+ //document.write(nokia.display());
+
+ //paramterized constructor
+ //class Mobile{
+
+  //constructor(model_no,color){
+    //this.model=model_no;
+    //this.color=color;
+  //}
+
+
+ //display(){
+ // return this.model+ "price rs.3000" +this.color;
+ //}
+/// }
+ //var samsung=new Mobile("galaxy" , "white");
+ //var oneplus=new Mobile("NORD CE 2" , "Blue");
+ //var iphone=new Mobile("16pro" , "purple");
+ //document.write(samsung.display()+"<br>");
+ //document.write(oneplus.display() +"<br>");
+ //
+ //document.write(iphone.display());
+
+
+
+//class  father {
+//fathermoney(){
+  //return "father money"
+//}
+//.}
+//class son extends father {
+  //sonmoney(){
+    //return "son money"
+  //}
+//}
+
+
+//class grandson extends son {
+  
+//}
+
+//var s=new son();
+//var g=new son();
+
+//document.write(g.sonmoney() +"<br>");
+//document.write(g.fathermoney());
+//document.write(s.fathermoney() +"<br>");
+//document.write(s.sonmoney());
+
+
+//super method
+
+class father{
+  constructor(money){
+    this.money=money;
+  }
+  showf(){
+    return this.money + "father money  <br>";
+  }
+}
+
+class son extends father{
+  constructor(money){
+super(money);
+  }
+  showS(){
+    return "sons money"
+  }
+}
+var s=new son("100000");
+document.write(s.showf());
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+//method overidding
+//class father{
+ 
+//show(){
+//return "super class"
+//}
+//}
+ //class son extends  father{
+
+//show(){
+ // return "sub class"
+//}
+ //}
+ //var s=new son();
+ //document.write(s.show());
+            </script>
+        </body>
+    </head>
+</html>

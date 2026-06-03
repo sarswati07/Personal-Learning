@@ -1,0 +1,14 @@
+body{
+    background-image: url("night.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    border: dotted;
+    border-color: whitesmoke;
+    background-attachment: fixed;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-attachment: fixed;
+}
+h1,p{
+    color: white;
+    
+}

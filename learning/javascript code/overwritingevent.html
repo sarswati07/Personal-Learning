@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>OVERWRITTING EVENT HANDLER</title>
+        <body>
+            <h1>overwritten in event handler in javascript</h1>
+        <button id="mybtn">CLICK ME</button> 
+        <script>
+            var btn=document.getElementById("mybtn");
+            btn.onclick=function show1(){
+                alert("clicked button 1")
+            }
+
+              btn.onclick=function show2(){
+                alert("clicked button 2")
+            }
+        </script>
+        </body>
+    </head>
+</html>
